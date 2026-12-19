@@ -20,7 +20,8 @@ O objetivo é ajudar a organizar o guarda-roupa e facilitar a escolha do que ves
 
 ## Protótipo
 
-Figma: https://www.figma.com/proto/JLmsiR9u9SCI5wCi3c4z77/prototipo---styling-virtual?t=necxy8AAIvwK8YlT-1
+- Figma: https://www.figma.com/proto/JLmsiR9u9SCI5wCi3c4z77/prototipo---styling-virtual?t=necxy8AAIvwK8YlT-1
+- Style guide: https://www.figma.com/proto/Fx3tn7q438F2nRRLjoLq78/STYLEGUIDE---styling-virtual?node-id=1-1125&t=tIIBKYHdu4hEhAuc-1
 
 ## Equipe
 
