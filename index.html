@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Styling Virtual</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="envoltorio">
+    <div class="moldura">
+      <header class="cabecalho">
+        <div class="titulo-marca">
+          <h1 class="marca">Styling Virtual<span class="ponto">.</span></h1>
+        </div>
+      </header>
+
+      <nav class="menu" aria-label="Navegação principal">
+        <button class="aba ativa" data-aba="acervo" onclick="navegar('acervo')">
+          GUARDA-ROUPA
+        </button>
+        <button class="aba" data-aba="looks" onclick="navegar('looks')">
+          MEUS LOOKS
+        </button>
+        <button class="aba inativa" data-aba="montar" onclick="navegar('montar')">
+          MONTAR LOOK
+        </button>
+        <button class="aba inativa" data-aba="semana" onclick="navegar('semana')">
+          PLANEJAR SEMANA
+        </button>
+        <button class="aba" data-aba="backup" onclick="navegar('backup')">
+          BACKUP
+        </button>
+      </nav>
+
+      <main id="conteudo" class="conteudo"></main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
